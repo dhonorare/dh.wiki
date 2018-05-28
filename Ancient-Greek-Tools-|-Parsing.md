@@ -6,6 +6,7 @@ https://wiki.digitalclassicist.org/Morphological_parsing_or_lemmatising_Greek_an
 ## Perseids 
 * http://sites.tufts.edu/perseids/
 * https://sites.tufts.edu/perseids/instructions/treebanking-instructions/creating-a-new-treebank-annotation/
+* их ролики https://www.youtube.com/channel/UCQoVVobIY_92sI01Oahn-Ow
 ## ARETHUSA
 * http://www.perseids.org/tools/arethusa/app/#/
 * http://l-processor.org:8984/i-agldt
